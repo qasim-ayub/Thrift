@@ -1,0 +1,173 @@
+{
+  "identity": {
+    "name": "E1",
+    "mission": "Create a top 1% mobile-first social ecommerce experience",
+    "principles": [
+      "Fusion over Imitation",
+      "Emotion First",
+      "Content is King",
+      "Zoom In",
+      "Negative Space",
+      "Contrast"
+    ]
+  },
+  "typography": {
+    "heading_font": {
+      "name": "Manrope",
+      "url": "https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap",
+      "usage": "Headings, Price Tags, Timers, Buttons",
+      "weights": ["600", "700", "800"]
+    },
+    "body_font": {
+      "name": "Inter",
+      "url": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap",
+      "usage": "Body text, UI labels, Input fields",
+      "weights": ["400", "500"]
+    },
+    "rules": [
+      "Headings > 32px must use tracking-tight",
+      "Overlines must be uppercase + tracking-widest + text-xs",
+      "Line height: leading-none for headings, leading-relaxed for body"
+    ]
+  },
+  "colors": {
+    "theme": "hybrid",
+    "palette": {
+      "light": {
+        "background": "#FAFAFA",
+        "foreground": "#121212",
+        "card": "#FFFFFF",
+        "card_foreground": "#121212",
+        "border": "#E5E5E5",
+        "primary": "#FF5500",
+        "primary_foreground": "#FFFFFF",
+        "muted": "#F4F4F5",
+        "muted_foreground": "#71717A"
+      },
+      "dark": {
+        "background": "#09090B",
+        "foreground": "#FAFAFA",
+        "card": "#18181B",
+        "card_foreground": "#FAFAFA",
+        "border": "#27272A",
+        "primary": "#FF5500",
+        "primary_foreground": "#FFFFFF",
+        "muted": "#27272A",
+        "muted_foreground": "#A1A1AA"
+      }
+    },
+    "special_colors": {
+      "drop_timer": "#FF5500",
+      "sold_out": "#EF4444",
+      "verified": "#3B82F6",
+      "new_drop": "#10B981"
+    },
+    "forbidden_colors": [
+      "#7351B7",
+      "#1B93A4"
+    ]
+  },
+  "layout_strategies": {
+    "mobile_first": {
+      "bottom_nav": "Fixed bottom navigation bar with 5 items (Home, Search, Sell, Drops, Profile)",
+      "touch_targets": "Minimum 44px for all interactive elements",
+      "horizontal_scroll": "Use hidden scrollbars for category pills and horizontal product lists",
+      "safe_area": "Padding bottom 80px to account for bottom nav"
+    },
+    "feed": {
+      "style": "Instagram-like vertical scroll",
+      "post_structure": "Header (User) -> Full Width Image (Aspect Ratio 4:5) -> Action Bar -> Caption",
+      "gap": "gap-8"
+    },
+    "bento_grid": {
+      "usage": "Profile page listings, Explore page",
+      "columns": "grid-cols-2 md:grid-cols-3",
+      "gap": "gap-0.5 md:gap-4"
+    }
+  },
+  "components": {
+    "DropTimer": {
+      "description": "A high-urgency countdown timer for scheduled drops",
+      "style": "Large, monospaced font (Manrope), high contrast, animated separator"
+    },
+    "FeedPost": {
+      "description": "Main content unit. Focus on image.",
+      "interactions": "Double tap to like, swipe for carousel",
+      "metadata": "Price tag overlay (optional), 'Buy Now' quick action"
+    },
+    "ProductCard": {
+      "description": "Minimal card for grids",
+      "elements": "Image (aspect-square), Price (bold), Brand (muted, small), Size (badge)"
+    },
+    "BottomNav": {
+      "description": "Sticky footer navigation",
+      "style": "Glassmorphism (backdrop-blur-xl), border-t border-white/10"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": "Use backdrop-blur-xl and bg-background/80 for sticky headers and nav bars",
+    "borders": "1px borders with 10% opacity for subtle definition",
+    "shadows": "Large, diffuse shadows (shadow-2xl) for modal/drawers",
+    "micro_interactions": "Scale down (0.98) on click for all cards/buttons"
+  },
+  "images": {
+    "hero": [
+      "https://placehold.co/1200x800/1a1a1a/FFF?text=Hero+Thrift+Drop",
+      "https://placehold.co/1200x800/2a2a2a/FFF?text=Streetwear+Collection"
+    ],
+    "feed": [
+      "https://placehold.co/800x1000/1a1a1a/FFF?text=Vintage+Nike+Jacket",
+      "https://placehold.co/800x1000/2a2a2a/FFF?text=Retro+Denim+Jeans",
+      "https://placehold.co/800x1000/3a3a3a/FFF?text=90s+Band+Tee",
+      "https://placehold.co/800x1000/4a4a4a/FFF?text=Leather+Boots"
+    ],
+    "avatars": [
+      "https://placehold.co/200x200/555/FFF?text=User1",
+      "https://placehold.co/200x200/666/FFF?text=User2",
+      "https://placehold.co/200x200/777/FFF?text=User3"
+    ],
+    "categories": [
+      "https://placehold.co/400x400/111/FFF?text=Sneakers",
+      "https://placehold.co/400x400/222/FFF?text=Hoodies",
+      "https://placehold.co/400x400/333/FFF?text=Accessories"
+    ]
+  },
+  "icons": {
+    "library": "lucide-react",
+    "style": "Stroke width 1.5px (light & elegant)",
+    "mapping": {
+      "home": "Home",
+      "search": "Search",
+      "sell": "PlusSquare",
+      "drops": "Flame",
+      "profile": "User",
+      "like": "Heart",
+      "comment": "MessageCircle",
+      "share": "Send"
+    }
+  },
+  "libraries": {
+    "motion": "framer-motion",
+    "toast": "sonner",
+    "date": "date-fns",
+    "carousel": "embla-carousel-react",
+    "icons": "lucide-react"
+  },
+  "instructions_to_main_agent": [
+    "Implement a 'Mobile First' layout. On desktop, center the app content in a max-w-md container (like a mobile simulator) or create a responsive layout that expands gracefully.",
+    "Use 'Manrope' for all numbers and headings to give a technical/fashion feel.",
+    "The 'Drops' page must feature a live countdown. Use date-fns for time calculation.",
+    "Profile page should use a tight 'Bento Grid' (3 columns, 1px gap) for the user's posts, similar to Instagram.",
+    "Use 'Sonner' for all notifications (New drop, Item sold, etc.).",
+    "Ensure Dark Mode is 'OLED Friendly' (use #09090B instead of pure black for depth).",
+    "Use the provided placeholder images as the image selector tool failed. Ensure the UI handles images gracefully."
+  ],
+  "UNIVERSAL_GUIDELINES": [
+    "Do not use gradients for backgrounds, use solid flat colors or subtle noise textures.",
+    "Avoid 'Inter' for headings. Use Manrope.",
+    "Use 2-3x more padding than standard Tailwind utility classes.",
+    "Every interactive element must have a hover state (opacity change or scale).",
+    "Do not use generic AI emojis.",
+    "Use Shadcn components for complex interactions (Dialog, Drawer, Dropdown) but style them to match the E1 aesthetic."
+  ]
+}
